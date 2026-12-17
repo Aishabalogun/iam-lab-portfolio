@@ -20,3 +20,11 @@
 *.jpeg
 _private/
 raw-evidence/
+
+# Individually reviewed, redacted screenshots used in the evidence index
+!/cloud-sync-ad-object-lookup.png
+!/cloud-sync-adsi-query.png
+!/cloud-sync-resource-not-found.png
+!/scim-redundant-export-details.png
+!/scim-success-and-skipped.png
+!/scim-update-success.png

@@ -12,6 +12,10 @@ Hands-on identity and access management (IAM) projects in a personal Microsoft E
 | [04 · Microsoft Graph risk reporting](04-graph-risk-reporting.md) | Microsoft Graph, PowerShell, Entra Identity Protection | App registration, read-only API permissions, CSV reporting and credential cleanup |
 | [05 · Device identity lab](05-device-identity.md) | Hyper-V, Windows clients, AD DS, Windows Hello for Business, Entra Kerberos | Domain join and device registration diagnostics; documenting readiness blockers |
 
+## Lab evidence & PowerShell
+
+[View original lab screenshots, troubleshooting notes, and PowerShell script files](EVIDENCE-AND-POWERSHELL.md). The evidence includes redacted Cloud Sync and SCIM provisioning logs and a verified ADSI query. The Graph report script reconstructs previously executed commands; an independent end-to-end rerun is pending.
+
 ## Troubleshooting highlights
 
 | Symptom | Investigation and result |
@@ -24,7 +28,7 @@ Hands-on identity and access management (IAM) projects in a personal Microsoft E
 ## Portfolio notes
 
 - All projects use isolated test identities and a personal lab environment.
-- Evidence is described from completed lab records. Original screenshots and scripts can be added after reviewing and sanitizing them.
+- Selected original screenshots and PowerShell command evidence are included. Other lab screenshots and independent rerun results can be added after review and sanitization.
 - These projects are lab experience, not employment history. The next step is to repeat each project independently and capture updated evidence.
 - No client secrets, personal account details, real tenant identifiers, employer/customer data, or raw logs containing identifiers should be committed.
 
