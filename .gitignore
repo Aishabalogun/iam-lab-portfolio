@@ -1,0 +1,22 @@
+# Credentials and environment-specific files
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.cer
+*.crt
+*secret*
+*credential*
+*token*
+# Raw logs, exports, diagnostics and unreviewed screenshots
+*.log
+*.csv
+*.evtx
+*.json
+*.png
+*.jpg
+*.jpeg
+_private/
+raw-evidence/
